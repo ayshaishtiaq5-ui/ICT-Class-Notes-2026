@@ -13,3 +13,11 @@ Cloud storage allows users to save files online and access them from different d
 3. Version Control
 
 Version control keeps a record of changes made to files and allows users to view previous versions.
+
+4. Everyday Examples
+
+Cloud Computing: Google Docs allows users to create and edit documents online.
+
+Cloud Storage: Google Drive allows users to store files online and access them from different devices.
+
+Version Control: GitHub records changes made to files and allows users to view their previous versions.
